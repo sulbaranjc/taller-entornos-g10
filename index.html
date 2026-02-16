@@ -1,12 +1,551 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Strike - Blog de Tecnología</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <h1>Plantilla inicial</h1>
+
+  <header class="site-header">
+    <div class="container clearfix">
+      <div class="logo">
+        <a href="#home">
+          <img src="img/logo.jpg" alt="Cyber Strike Logo" class="logo-img">
+          <span>Cyber Strike</span>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#games">Juegos</a></li>
+          <li><a href="#shop">Tienda</a></li>
+          <li><a href="#about">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+    <div id="mobile-menu" class="mobile-nav">
+      <a href="#home">Inicio</a>
+      <a href="#games">Juegos</a>
+      <a href="#shop">Tienda</a>
+      <a href="#about">Sobre</a>
+    </div>
+  </header>
+
+
+  <section id="home" class="hero">
+    <div class="hero-overlay">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-text="CYBER STRIKE">CYBER STRIKE</h1>
+          <h2 class="hero-slogan">IMPACTA <span class="highlight">.</span> DOMINA <span class="highlight">.</span>
+            ELIMINA</h2>
+          <p class="hero-desc">“Tu punto de encuentro gamer: información fresca, contenido de calidad y todo el
+            equipamiento que necesitas para dominar cada partida.”</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook-official"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container main-container clearfix">
+
+
+    <div class="main-content">
+
+
+      <article id="games" class="section-block">
+        <h2 class="section-title">Lista de Juegos Destacados</h2>
+        <div class="gallery clearfix">
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.playstation.com" target="_blank">
+                <img src="https://spaces.w3schools.com/images/playstation-brands.svg" alt="Playstation">
+                <h3>Playstation</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.xbox.com" target="_blank">
+                <img src="img/xbox-logo-green-3840x2160-22116.jpg" alt="Xbox">
+                <h3>Xbox</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://pacman.com" target="_blank">
+                <img src="img/hd-pacman-uwpjnonu52hcp1wv.jpg" alt="Pacman">
+                <h3>Pacman</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.marvel.com/characters/spider-man-peter-parker" target="_blank">
+                <img src="img/@Wallpaper_4K3D (13133).jpeg" alt="Spiderman">
+                <h3>Spiderman</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.konami.com/games/silenthill/" target="_blank">
+                <img src="img/silent-hill-1920-x-1080-background-lu85fkfp8gfxcn6l.jpg" alt="Silent Hill">
+                <h3>Silent Hill</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.dc.com/characters/batman" target="_blank">
+                <img src="img/dusk-vigilante-batman-silhouette-6qjzoqe510sqdl9k.jpg" alt="Batman">
+                <h3>Batman</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.cyberpunk.net/" target="_blank">
+                <img src="img/cyberpunk-2077.jpg" alt="Cyberpunk">
+                <h3>Cyberpunk</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://mario.nintendo.com/" target="_blank">
+                <img src="img/8-bit-mario-mdaWkw1-600.jpg" alt="Mario">
+                <h3>Mario</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.ubisoft.com/en-us/game/assassins-creed" target="_blank">
+                <img src="img/assassin-s-creed-assassin-s-creed-syndicate-logo-wallpaper-preview.jpg"
+                  alt="Assassins Creed">
+                <h3>Assassins Creed</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://bethesda.net/en/game/doom" target="_blank">
+                <img src="img/doom_eternal_bg_date_m_n_launch.jpg" alt="Doom">
+                <h3>Doom</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.callofduty.com/" target="_blank">
+                <img src="img/BO-CONFIRMATION-TOUT.jpg" alt="Call of Duty">
+                <h3>Call of Duty</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="http://www.devilmaycry5.com/" target="_blank">
+                <img src="img/devil-may-cry-5-interview-discussing-the-soundtrack-w422eq37u74ho9tm.jpg"
+                  alt="Devil May Cry">
+                <h3>Devil May Cry</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.rockstargames.com/gta-v" target="_blank">
+                <img src="img/Grand-Theft-Auto-V-Premium-Edition-90.jpg" alt="GTA V">
+                <h3>GTA V</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.playstation.com/en-us/uncharted/" target="_blank">
+                <img src="img/uncharted-y5wt54otbfmw8wxy.jpg" alt="Uncharted">
+                <h3>Uncharted</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.playstation.com/en-us/games/the-last-of-us-part-i/" target="_blank">
+                <img src="img/HD-wallpaper-the-last-of-us-2023-intro-logo.jpg" alt="The Last Of Us">
+                <h3>The Last Of Us</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.thewitcher.com/" target="_blank">
+                <img src="img/new_project_-_2023-04-05t141127.373.jpg" alt="The Witcher">
+                <h3>The Witcher</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.halowaypoint.com/" target="_blank">
+                <img src="img/halo.jpg" alt="Halo">
+                <h3>Halo</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://blog.counter-strike.net/" target="_blank">
+                <img src="img/1080p-counter-strike-global-offensive-background-1920-x-1080-zc9x5ldviv7mj7s2.jpg"
+                  alt="Counter Strike">
+                <h3>Counter Strike</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.rockstargames.com/reddeadredemption2" target="_blank">
+                <img src="img/Reddeadcover.jpg" alt="Red Dead">
+                <h3>Red Dead</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.playstation.com/en-us/god-of-war/" target="_blank">
+                <img src="img/wp7487798.jpg" alt="God of War">
+                <h3>God of War</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.mortalkombat.com/" target="_blank">
+                <img src="img/mortal-kombat-background-7lxmmn0711iqnwkm.jpg" alt="Mortal Kombat">
+                <h3>Mortal Kombat</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.ea.com/games/fifa" target="_blank">
+                <img src="img/gamescom-fc26.jpg" alt="FIFA">
+                <h3>FIFA</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.ubisoft.com/en-us/game/far-cry/far-cry-6" target="_blank">
+                <img src="img/far-cry-6-game-poster-nq4t0zprkse1trgt.jpg" alt="Far Cry">
+                <h3>Far Cry</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.ea.com/games/battlefield" target="_blank">
+                <img src="img/battlefield-6-2880x1800-23507.jpg" alt="Battlefield">
+                <h3>Battlefield</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.innersloth.com/games/among-us/" target="_blank">
+                <img src="img/among-us-red-crewmate-suspicious-pjxlwzh3vi3paygg.jpg" alt="Among Us">
+                <h3>Among Us</h3>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="card">
+              <a href="https://www.residentevil.com/" target="_blank">
+                <img src="img/4_zu_3.jpg" alt="Resident Evil">
+                <h3>Resident Evil</h3>
+              </a>
+            </div>
+          </div>
+
+
+
+        </div>
+      </article>
+
+
+      <article id="news" class="section-block">
+        <h2 class="section-title">Noticias Gaming</h2>
+        <div class="news-list">
+
+          <div class="news-item clearfix">
+            <div class="news-img">
+              <img src="img/1343866 (1).jpeg" alt="GTA VI">
+            </div>
+            <div class="news-content">
+              <h3>GTA VI: Todo lo que sabemos</h3>
+              <p class="news-meta"><i class="fa fa-calendar"></i> 28 Nov 2025 | <i class="fa fa-user"></i> Admin</p>
+              <p>Rockstar Games ha revelado nuevos detalles sobre el mapa y la historia. Se confirma que volveremos a
+                Vice City con un mapa más grande que nunca...</p>
+              <a href="https://www.rockstargames.com/" target="_blank" class="btn-small">Leer más</a>
+            </div>
+          </div>
+
+          <div class="news-item clearfix">
+            <div class="news-img">
+              <img src="img/ps5-pictures-xqppek7yp0a6ird2.jpg" alt="PS5 Pro">
+            </div>
+            <div class="news-content">
+              <h3>PS5 Pro: ¿Vale la pena?</h3>
+              <p class="news-meta"><i class="fa fa-calendar"></i> 27 Nov 2025 | <i class="fa fa-user"></i> Editor</p>
+              <p>Analizamos las especificaciones técnicas de la nueva consola de Sony. ¿Es el salto de rendimiento
+                suficiente para justificar la actualización?</p>
+              <a href="https://www.playstation.com/" target="_blank" class="btn-small">Leer más</a>
+            </div>
+          </div>
+
+          <div class="news-item clearfix">
+            <div class="news-img">
+              <img src="img/esports-1024-x-513-wallpaper-2op8nlz3bmwm26kk.jpg" alt="Esports">
+            </div>
+            <div class="news-content">
+              <h3>Final Mundial de LoL</h3>
+              <p class="news-meta"><i class="fa fa-calendar"></i> 25 Nov 2025 | <i class="fa fa-user"></i> Reporter</p>
+              <p>Un resumen completo de la gran final que rompió récords de audiencia. Las mejores jugadas y las
+                reacciones de los campeones.</p>
+              <a href="https://lolesports.com/" target="_blank" class="btn-small">Leer más</a>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+
+      <article id="shop" class="section-block">
+        <h2 class="section-title">Nuestra Tienda</h2>
+        <div class="store-grid clearfix">
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/teclados" target="_blank">
+                <img src="https://spaces.w3schools.com/images/dbgbyzFR8uI.jpg" alt="Keyboard">
+                <div class="store-info">
+                  <h4>Keyboard</h4>
+                  <p>Desde 20€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/sobremesa" target="_blank">
+                <img src="https://spaces.w3schools.com/images/qAgZDCgb7go.jpg" alt="PC">
+                <div class="store-info">
+                  <h4>PC Gaming</h4>
+                  <p>Desde 500€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/ratones" target="_blank">
+                <img src="https://spaces.w3schools.com/images/xo-MJALGPrI.jpg" alt="Mouse">
+                <div class="store-info">
+                  <h4>Mouse</h4>
+                  <p>Desde 20€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/auriculares" target="_blank">
+                <img src="https://spaces.w3schools.com/images/sYhyE3CeTy4.jpg" alt="Headphone">
+                <div class="store-info">
+                  <h4>Headphone</h4>
+                  <p>Desde 60€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/monitores" target="_blank">
+                <img src="https://spaces.w3schools.com/images/Hpaq-kBcYHk.jpg" alt="Monitor">
+                <div class="store-info">
+                  <h4>Monitor</h4>
+                  <p>Desde 200€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/joysticks" target="_blank">
+                <img src="https://spaces.w3schools.com/images/dkb3wApu5XQ.jpg" alt="Joystick">
+                <div class="store-info">
+                  <h4>Joystick</h4>
+                  <p>Desde 70€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/consolas/ps5" target="_blank">
+                <img src="img/ps5-playstation-symbol-wrp4kuld4jzqj1su.jpg" alt="Playstation">
+                <div class="store-info">
+                  <h4>Playstation</h4>
+                  <p>Desde 300€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="store-item">
+            <div class="store-card">
+              <a href="https://www.pccomponentes.com/consolas/xbox-series" target="_blank">
+                <img src="img/cool-xbox-qk323zgvghm48xuz.jpg" alt="XBOX">
+                <div class="store-info">
+                  <h4>XBOX</h4>
+                  <p>Desde 250€</p>
+                  <button class="btn">Ver más</button>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+
+    <aside class="sidebar">
+
+
+      <div id="about" class="widget">
+        <h3 class="widget-title">Sobre Nosotros</h3>
+        <p>Somos apasionados por la tecnología y los videojuegos. Traemos las últimas novedades y los mejores productos
+          para ti.</p>
+      </div>
+
+
+      <div id="events" class="widget">
+        <h3 class="widget-title">Próximo Evento</h3>
+        <div class="event-card">
+          <span class="badge">Spiderman Challenge</span>
+          <mark class="badge">
+            <h4>A World Beyond Skills</h4>
+          </mark>
+          <p>Prepárate para un desafío único donde la velocidad, los reflejos y la estrategia se unen.
+            Demuestra tu destreza, compite contra otros jugadores y alcanza el ranking oficial de Spiderman Challenge.
+            ¡El mundo está observando!</p>
+          <div class="countdown">
+            <div class="cd-box">45<span>D</span></div>
+            <div class="cd-box">24<span>H</span></div>
+            <div class="cd-box">60<span>M</span></div>
+          </div>
+          <button class="btn btn-full">Registrarse</button>
+        </div>
+      </div>
+
+
+      <div id="contact" class="widget">
+        <h3 class="widget-title">Contacto</h3>
+        <ul class="contact-list">
+          <li><i class="fa fa-map-marker"></i> Madrid, España ,C. de Carlos Hernández, 19, Cdad. Lineal, 28017 Madrid
+          </li>
+          <li><i class="fa fa-envelope"></i> hamidkamalvand12@gmail.com</li>
+          <li><i class="fa fa-phone"></i> 645 747 718</li>
+        </ul>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Tu email...">
+          <button type="submit">Suscribir</button>
+        </form>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-social">
+        <a href="#"><i class="fa fa-facebook"></i></a>
+        <a href="#"><i class="fa fa-instagram"></i></a>
+        <a href="#"><i class="fa fa-twitter"></i></a>
+      </div>
+      <p>&copy; 2025 Hamid Reza Kamalvand. Todos los derechos reservados.</p>
+      <a href="#home" class="back-to-top">Volver arriba <i class="fa fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      var x = document.getElementById("mobile-menu");
+      if (x.style.display === "block") {
+        x.style.display = "none";
+      } else {
+        x.style.display = "block";
+      }
+    }
+  </script>
 </body>
+
 </html>
